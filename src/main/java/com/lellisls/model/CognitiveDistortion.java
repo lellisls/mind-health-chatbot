@@ -1,0 +1,14 @@
+package com.lellisls.model;
+
+public enum CognitiveDistortion {
+    ALL_OR_NOTHING,
+    OVERGENERALIZATION,
+    CATASTROPHIZING,
+    MIND_READING,
+    PERSONALIZATION,
+    EMOTIONAL_REASONING,
+    SHOULD_STATEMENTS,
+    LABELING,
+    DISCOUNTING_POSITIVE,
+    NONE
+}
