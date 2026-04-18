@@ -17,8 +17,8 @@ public class ChatResource {
     public MessageHistory chat(String message) {
         MessageHistory mh = new MessageHistory();
         mh.message = message;
-        mh.timestamp = Instant.now();
         mh.cognitiveDistortion = CognitiveDistortion.NONE;
+        mh.persist();
         return mh;
     }
 }
